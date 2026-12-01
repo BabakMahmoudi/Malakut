@@ -20,8 +20,8 @@
 
 ## Further attribution evidence
 
-- **Latif Nazemi, “خاستگاه شعر از دیدگاه مولانا,” reproduced by Maulana Haus.** [Article](https://maulana-haus.de/خاستگاه-شعراز-دیدگاه-مولانا/). Secondary commentary inspected on 27 November 2026: discusses the poem's circulation under Rumi's name and objections to its attribution. Its reports concerning older textual witnesses still require direct checking; they are not treated here as proof of authorship or of borrowing in either direction.
-- **Shereheyat, “مرغ باغ ملکوت.”** [Poem supplied by Babak](https://www.shereheyat.ir/poetry/poems/مرغ-باغ-ملکوت). The accessible page reproduces a fuller version beginning «روزها فکر من این است و همه شب سخنم», but identifies no author or edition. It documents a circulating text, not an established attribution.
+- **Latif Nazemi, <span dir="rtl">“خاستگاه شعر از دیدگاه مولانا”</span>, reproduced by Maulana Haus.** [Article](https://maulana-haus.de/خاستگاه-شعراز-دیدگاه-مولانا/). Secondary commentary inspected on 27 November 2026: discusses the poem's circulation under Rumi's name and objections to its attribution. Its reports concerning older textual witnesses still require direct checking; they are not treated here as proof of authorship or of borrowing in either direction.
+- **Shereheyat, <span dir="rtl">“مرغ باغ ملکوت”</span>.** [Poem supplied by Babak](https://www.shereheyat.ir/poetry/poems/مرغ-باغ-ملکوت). The accessible page reproduces a fuller version beginning <span dir="rtl">«روزها فکر من این است و همه شب سخنم»</span>, but identifies no author or edition. It documents a circulating text, not an established attribution.
 
 Distinguish the provenance of the individual Malakut verse from that of the fuller poem. Popular attribution, an internal address to Shams, and textual inclusion in a particular edition are separate kinds of evidence. Establishing who borrowed from whom requires further research.
 
