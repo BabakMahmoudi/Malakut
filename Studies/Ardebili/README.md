@@ -17,7 +17,7 @@
 | [Sources/principles-of-struggle-ed2.pdf](Sources/principles-of-struggle-ed2.pdf) | نسخهٔ اصلی دریافت‌شده از سایت نویسنده |
 | [Reading/INDEX.md](Reading/INDEX.md) | نقشهٔ خواندن و پیگیری پیشرفت |
 | [Reading/CLAIMS.md](Reading/CLAIMS.md) | دفتر ثبت ادعاها و استدلال‌ها |
-| [QUESTIONS.md](QUESTIONS.md) | پرسش‌های باز، با شواهد انتساب مدعا و صورت‌بندی دقیق؛ نخستین پرسش دربارهٔ اعتبار شناخت و معنابخشی |
+| [QUESTIONS.md](QUESTIONS.md) | فهرست کوتاه پرسش‌های اصلی؛ شواهد و تحلیل هر پرسش در سند مستقلِ پیوندشده آمده است |
 | [خلاصهٔ مستند بحث شناخت و معنا](Reading/2026-12-01-scientific-knowledge-and-plastic-truth-summary.md) | صورت‌بندی فعلی اختلاف، نقل‌قول‌های مستقیم و ارجاعات دقیق |
 | [Dialogs/README.md](Dialogs/README.md) | روش مباحثهٔ خیالی و حفظ سابقهٔ گفت‌وگو |
 | [Essays/README.md](Essays/README.md) | معیار تدوین مقاله |
