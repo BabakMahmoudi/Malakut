@@ -60,4 +60,25 @@ Rudolf Carnap, *Logical Foundations of Probability*, University of Chicago Press
 - وضعیت: بخش‌های مربوط در ۲ دسامبر ۲۰۲۶ بررسی شدند؛ استفاده در [پرسش پنجم](../Questions/05-fallible-scientific-knowledge.md) بازگویی است، نه نقل‌قول مستقیم.
 - این استفاده، پذیرش تمام دستگاه فنی کارناپ یا ادعای حل نهایی مسئلهٔ استقرا نیست.
 
+## A07 — باخ و سورنسن: فرضیهٔ آگاهی ماشینی
+
+Joscha Bach and Hikari Sorensen, *The Machine Consciousness Hypothesis*, CIMC؛ انتشار ۱۵ سپتامبر ۲۰۲۵، به‌روزرسانی ۱۵ ژانویهٔ ۲۰۲۶ طبق صفحهٔ رسمی.
+
+- [متن رسمی](https://cimc.ai/publications/the-machine-consciousness-hypothesis/).
+- محل استفاده: بند آغازشونده با «The self is an agentic idea» و بخش «Genesis: How consciousness creates the world and the self in the mind».
+- وضعیت: بخش‌های مربوط به ذهن، خود، مدل جهان و حدود فرضیه در ۶ دسامبر ۲۰۲۶ بررسی شدند. این متن مبنای اصلی بازگویی روایت باخ در [انشای ضرورت معنا](../Essays/2026-12-05-expecting-meaning.md) است.
+- «خودِ روایت‌ساز و توجیه‌خواه» و مقایسهٔ آن با سوژهٔ اردبیلی، پیشنهاد این انشا هستند؛ به باخ نسبت داده نمی‌شوند. این روایت نیز نتیجهٔ اثبات‌شده یا پیامد ضروری یادگیری تقویتی معرفی نمی‌شود.
+
+## A08 — گفت‌وگوی باخ در Machine Learning Street Talk
+
+Joscha Bach, interview with Tim Scarfe, *Why Consciousness Might Not Be Hard At All (Joscha Bach)*، کانال Machine Learning Street Talk؛ ۲ نوامبر ۲۰۲۶ به وقت UTC، مدت ۱:۳۷:۰۸. دادهٔ یوتیوب زمان انتشار را ۱ نوامبر به وقت UTC−8 ثبت می‌کند. نسخهٔ پادکست با عنوان *Why Leibniz Couldn't Find the Mind Inside the Mill (Joscha Bach)* نیز نمایه شده است.
+
+- [ویدئوی اصلی](https://www.youtube.com/watch?v=yW_ngvMFlYs).
+- [۰۶:۱۶ — بخش معرفی و بازخوانی روایت پیدایش مدل جهان و خود](https://www.youtube.com/watch?v=yW_ngvMFlYs&t=376s).
+- [۲۴:۲۱ — ادراکِ ادراک‌کردن](https://www.youtube.com/watch?v=yW_ngvMFlYs&t=1461s).
+- [۳۲:۰۴ — دو بخش فرضیه و امکان شکست مستقل آن‌ها](https://www.youtube.com/watch?v=yW_ngvMFlYs&t=1924s).
+- [متن همراه معرفی‌شده در توضیحات ناشر](https://app.rescript.info/share/fc7088df0dc8b84200aa6e01c9a9ab6a).
+- وضعیت بررسی: عنوان، ناشر، تاریخ، مدت، توضیحات و زمان‌بندی مستقیماً از داده‌های صفحهٔ یوتیوب دریافت شدند. متن پیاده‌شدهٔ ثانویهٔ بخش آغازین نیز برای یافتن محل بحث دیده شد؛ کل صوت/ویدئو شنیده نشده و متن همراه Rescript در مسیر بررسی باز نشد. زمان‌های بالا آغاز فصل‌های اعلام‌شدهٔ ناشرند، نه زمان دقیق یک نقل‌قول مقابله‌شده با صوت.
+- انتساب تفصیلی دربارهٔ خود در انشا بر A07 متکی است؛ مصاحبه منبع مکمل و راهنمای مراجعه است. برداشت ما از تازگی این مصاحبه به معنای احراز آخرین‌بودن آن در همهٔ کانال‌ها نیست.
+
 </div>
